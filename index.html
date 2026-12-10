@@ -1,625 +1,707 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ann Debbie Bedrijo | General Virtual Assistant, Administrative and Bookkeeping Support.">
 
-    <meta property="og:type" content="website">
-<meta property="og:url" content="https://debbieb05.github.io/">
-<meta property="og:title" content="Ann Debbie Bedrijo | Strategic VA & Social Media Manager">
-<meta property="og:description" content="Reliable Virtual Assistant specializing in strategic operations, bookkeeping, and social media management.">
-<meta property="og:image" content="https://debbieb05.github.io/assets/images/ann-debbie-db-brand-logo.png">
-    
-    <title>Ann Debbie Bedrijo | Strategic VA & Social Media Manager</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --midnight-teal: #004D4D;
-            --muted-gold: #C5A059;
-            --warm-beige: #F9F7F2;
-            --text-gray: #555;
-            --white: #ffffff;
-            --card-bg: #FCFAF7;
-            --nav-height: 90px;
-        }
+<title>Ann Debbie Bedrijo | General Virtual Assistant</title>
 
-        /* Core Reset & Base Styles */
-        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-        html, body { width: 100%; overflow-x: hidden; }
-        body { font-family: 'Inter', sans-serif; background-color: var(--white); color: #333; line-height: 1.6; }
-        .container { width: 90%; max-width: 1100px; margin: 0 auto; }
-        
-        /* Adjust section anchors so sticky nav doesn't overlap header titles */
-        section, header { scroll-margin-top: var(--nav-height); }
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 
-        /* Premium Sticky Navigation */
-        header.site-header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: var(--nav-height);
-            z-index: 2000;
-            background: transparent;
-            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-            display: flex;
-            align-items: center;
-        }
+<style>
+:root {
+  --teal: #004D4D;
+  --green: #5b7978;
+  --beige: #e1c6b8;
+  --gold: #C5A059;
+  --cream: #faf7f3;
+  --text: #344444;
+  --muted: #6d7a79;
+}
 
-        /* Scrolled State via JS */
-        header.site-header.scrolled {
-            background: rgba(255, 255, 255, 0.95);
-            height: 80px;
-            box-shadow: 0 4px 30px rgba(0, 51, 51, 0.04);
-            border-bottom: 1px solid rgba(0, 77, 77, 0.06);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-        }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-        nav {
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 5%;
-        }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
 
-        .nav-brand { display: flex; align-items: center; gap: 15px; text-decoration: none; }
-        .nav-logo { height: 45px; width: auto; display: block; transition: transform 0.3s ease; }
-        .nav-brand:hover .nav-logo { transform: scale(1.03); }
-        .nav-name { font-family: 'Playfair Display', serif; font-weight: 700; color: var(--midnight-teal); font-size: 1.2rem; letter-spacing: 1px; text-transform: uppercase; }
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
 
-        .nav-links { display: flex; gap: 30px; list-style: none; align-items: center; }
-        .nav-links a { 
-            text-decoration: none; 
-            color: var(--text-gray); 
-            font-size: 0.72rem; 
-            font-weight: 700; 
-            text-transform: uppercase; 
-            letter-spacing: 1.5px;
-            position: relative;
-            padding: 8px 0;
-            transition: color 0.3s ease;
-        }
-        
-        /* Subtle Hover & Active Section Underlines */
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background-color: var(--muted-gold);
-            transition: width 0.3s cubic-bezier(0.25, 1, 0.5, 1);
-        }
-        .nav-links a:hover { color: var(--midnight-teal); }
-        .nav-links a:hover::after { width: 100%; }
-        .nav-links li.active a { color: var(--midnight-teal); font-weight: 700; }
-        .nav-links li.active a::after { width: 100%; background-color: var(--midnight-teal); }
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
 
-        /* Mobile Hamburger Trigger */
-        .nav-toggle {
-            display: none;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 10px;
-            z-index: 2100;
-        }
-        .nav-toggle span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--midnight-teal);
-            margin: 5px 0;
-            transition: all 0.3s ease;
-        }
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #eee;
+}
 
-        /* Utilities */
-        .hero-label { 
-            color: var(--muted-gold); 
-            font-weight: 700; 
-            text-transform: uppercase; 
-            letter-spacing: 2px; 
-            font-size: 0.75rem; 
-            display: block;
-            margin-bottom: 15px;
-        }
+nav {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-        .btn {
-            display: inline-block;
-            background: var(--midnight-teal);
-            color: white !important;
-            padding: 18px 35px;
-            border-radius: 4px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: 0.3s ease;
-            border: 1px solid var(--midnight-teal);
-        }
-        .btn:hover { background: transparent; color: var(--midnight-teal) !important; transform: translateY(-2px); }
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: bold;
+  color: var(--teal);
+  text-decoration: none;
+}
 
-        .btn-outline {
-            background: transparent;
-            color: var(--midnight-teal) !important;
-            border: 1px solid var(--midnight-teal);
-            margin-left: 15px;
-        }
-        .btn-outline:hover { background: var(--midnight-teal); color: white !important; }
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
 
-        /* Services Lists */
-        .services-list { list-style: none; padding: 0; margin-bottom: 20px; }
-        .services-list li { 
-            position: relative; 
-            padding-left: 25px; 
-            margin-bottom: 12px; 
-            font-size: 0.95rem; 
-            color: var(--text-gray);
-        }
-        .services-list li::before { 
-            content: "•"; 
-            color: var(--muted-gold); 
-            position: absolute; 
-            left: 0; 
-            font-weight: bold; 
-        }
-        .card-result { font-size: 0.95rem; border-top: 1px solid #eee; padding-top: 15px; margin-top: auto; }
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
 
-        /* Portfolio Structure with Smart Alignment Control */
-        .work-card {
-            display: flex; 
-            background: #fff; 
-            border: 1px solid #f0f0f0; 
-            border-radius: 20px; 
-            overflow: hidden; 
-            flex-wrap: wrap;
-            margin-bottom: 60px;
-        }
-        .work-img { 
-            flex: 1 1 450px; 
-            background: #fdfcfb; 
-            max-height: 520px; 
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            padding: 20px;
-        }
-        /* Prevents cropping, retains original layout shapes safely */
-        .work-img img, .work-img video { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: contain; 
-            display: block; 
-        }
-        .work-content { flex: 1 1 350px; padding: 50px; display: flex; flex-direction: column; justify-content: center; }
-        .work-content p { margin-bottom: 12px; font-size: 0.95rem; }
-        .work-content p strong { color: var(--midnight-teal); }
-        .work-content .impact-highlight { border-left: 3px solid var(--muted-gold); padding-left: 12px; margin-top: 10px; font-weight: 600; color: #333; }
+.nav-links a:hover {
+  color: var(--gold);
+}
 
-        /* Responsive Breakpoints */
-        @media (max-width: 991px) {
-            .nav-toggle { display: block; }
-            
-            /* Fullscreen Mobile Drawer Menu */
-            .nav-links {
-                position: fixed;
-                top: 0;
-                right: -100%;
-                width: 80%;
-                max-width: 400px;
-                height: 100vh;
-                background: #fff;
-                flex-direction: column;
-                justify-content: center;
-                gap: 40px;
-                box-shadow: -10px 0 30px rgba(0,0,0,0.05);
-                transition: right 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-                z-index: 1900;
-                padding: 50px;
-            }
-            .nav-links a { font-size: 0.9rem; }
-            .nav-links.open { right: 0; }
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 25px;
+  color: var(--teal);
+  cursor: pointer;
+}
 
-            /* Hamburger transformation to X */
-            .nav-toggle.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
-            .nav-toggle.open span:nth-child(2) { opacity: 0; }
-            .nav-toggle.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6deg); }
-        }
+.hero {
+  background: var(--cream);
+  padding: 110px 0;
+}
 
-        @media (max-width: 768px) {
-            h1 { font-size: 2.2rem !important; }
-            .btn-outline { margin-left: 0; margin-top: 15px; }
-            .hero-actions { display: flex; flex-direction: column; width: 100%; max-width: 300px; margin: 0 auto; }
-            .work-content { padding: 40px 30px; }
-            .work-img { min-height: 320px; padding: 15px; }
-        }
-    </style>
+.eyebrow {
+  color: #9a783f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--teal);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  max-width: 850px;
+  margin-bottom: 22px;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  padding: 13px 23px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 5px 8px 5px 0;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--teal);
+  border: 1px solid var(--teal);
+}
+
+section {
+  padding: 80px 0;
+}
+
+.section-intro {
+  max-width: 720px;
+  margin-bottom: 35px;
+}
+
+.section-intro p,
+.description {
+  color: var(--muted);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.profile-photo {
+  width: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  border-radius: 7px;
+  background: var(--cream);
+}
+
+.note {
+  background: var(--cream);
+  border-left: 4px solid var(--gold);
+  padding: 18px;
+  margin-top: 22px;
+}
+
+.soft {
+  background: var(--cream);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e9e9e5;
+  border-radius: 7px;
+  padding: 27px;
+}
+
+.card p, .card li {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card ul {
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.card li {
+  margin-bottom: 6px;
+}
+
+.project-label {
+  display: inline-block;
+  background: #f4eee1;
+  color: #8b6c36;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.project p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 9px;
+}
+
+.timeline {
+  max-width: 850px;
+}
+
+.job {
+  border-left: 3px solid var(--gold);
+  padding: 5px 0 25px 22px;
+  margin-bottom: 15px;
+}
+
+.date {
+  color: #99783f;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.job p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.tool {
+  padding: 9px 15px;
+  border: 1px solid #e5e5e0;
+  border-radius: 30px;
+  font-size: 13px;
+  background: white;
+  color: var(--text);
+}
+
+.tool-note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+.contact {
+  background: var(--teal);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  color: white;
+}
+
+.contact p {
+  color: #e1e9e7;
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.contact .btn {
+  background: white;
+  color: var(--teal);
+}
+
+footer {
+  background: #003d3d;
+  color: #ddd;
+  text-align: center;
+  padding: 22px;
+  font-size: 12px;
+}
+
+@media(max-width: 760px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 25px 5%;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-photo {
+    max-width: 250px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+}
+</style>
 </head>
+
 <body>
 
-    <!-- Header Navigation -->
-    <header class="site-header" id="site-nav">
-        <nav>
-            <a href="#home" class="nav-brand">
-                <img class="nav-logo" src="assets/images/ann-debbie-db-brand-logo.png" alt="Logo">
-                <span class="nav-name">Ann Debbie Bedrijo</span>
-            </a>
-            
-            <button class="nav-toggle" id="menu-btn" aria-label="Toggle Navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+<header>
+  <nav class="container">
+    <a href="#home" class="logo">Ann Debbie Bedrijo</a>
 
-            <ul class="nav-links" id="nav-menu">
-                <li class="active"><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
 
-    <!-- Hero Section -->
-    <header id="home" style="padding: calc(var(--nav-height) + 80px) 5% 100px; background-color: var(--warm-beige); text-align: center;">
-        <div style="max-width: 850px; margin: 0 auto;">
-            <span class="hero-label">Strategic Virtual Support</span>
-            <h1 style="font-family: 'Playfair Display', serif; font-size: 3.2rem; line-height: 1.2; color: var(--midnight-teal); margin-bottom: 25px; font-weight: 700;">
-                You built a remarkable business.<br>Now let’s give you the time to <em>actually run it.</em>
-            </h1>
-            <p style="font-size: 1.2rem; color: var(--text-gray); max-width: 700px; margin: 0 auto 40px; line-height: 1.7;">
-                High-level operational support and social media strategy for busy entrepreneurs, coaches, and creators. I take care of the chaos so you can focus on the big picture.
-            </p>
-            <div class="hero-actions">
-                <a href="#contact" class="btn">Let’s Reclaim Your Time</a>
-                <a href="#services" class="btn btn-outline">Explore My Services</a>
-            </div>
-        </div>
-    </header>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <!-- About Me Section -->
-    <section id="about" style="padding: 100px 5%; background-color: #ffffff; color: #003333;">
-        <div style="max-width: 1100px; margin: 0 auto;">
-            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 50px; margin-bottom: 80px;">
-                
-                <!-- Profile Photo Split -->
-                <div style="flex: 1; min-width: 280px; max-width: 380px; margin: 0 auto;">
-                    <img src="assets/images/db-professional-profile.jpg" alt="Ann Debbie Bedrijo" 
-                         style="width: 100%; height: auto; border-radius: 4px; filter: grayscale(10%); box-shadow: 15px 15px 0px var(--warm-beige); border: 1px solid rgba(197, 160, 89, 0.2);">
-                </div>
+<main>
 
-                <!-- Bio Text Split -->
-                <div style="flex: 1.5; min-width: 320px;">
-                    <span class="hero-label">Behind The Scenes</span>
-                    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; line-height: 1.2; margin-bottom: 20px; color: var(--midnight-teal); font-weight: 700;">
-                        Your partner in growth and organization.
-                    </h2>
-                    <p style="font-size: 1.1rem; line-height: 1.7; color: #444; margin-bottom: 15px;">
-                        I know what it feels like to have a vision that outgrows your calendar. 
-                    </p>
-                    <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-gray); margin-bottom: 15px;">
-                        As a Virtual Assistant and Social Media Manager, I step into your business to bridge the gap between brilliant ideas and daily execution. With a background rooted in strategic operations, bookkeeping, and digital marketing, I don't just check off tasks—I build systems that last.
-                    </p>
-                    <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-gray);">
-                        I blend meticulous organization with creative strategy. Whether I’m streamlining your backend operations or shaping your brand’s digital voice, my goal is simple: to bring clarity, consistency, and peace of mind back to your professional life.
-                    </p>
-                </div>
-            </div>
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="eyebrow">General Virtual Assistant</div>
 
-            <!-- Pillars / Strategic Blueprint -->
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; border-top: 1px solid #eee; padding-top: 60px;">
-                <div style="padding-right: 15px;">
-                    <h3 style="font-size: 1rem; color: var(--muted-gold); text-transform: uppercase; margin-bottom: 12px; letter-spacing: 1px; font-weight: 700;">01. Proactive Anticipation</h3>
-                    <p style="font-size: 0.95rem; color: var(--text-gray);">You won't need to micromanage me. I look ahead, spot operational bottlenecks before they happen, and bring actionable solutions to the table.</p>
-                </div>
-                <div style="padding-right: 15px;">
-                    <h3 style="font-size: 1rem; color: var(--muted-gold); text-transform: uppercase; margin-bottom: 12px; letter-spacing: 1px; font-weight: 700;">02. Systems Meet Aesthetics</h3>
-                    <p style="font-size: 0.95rem; color: var(--text-gray);">It is rare to find a partner who values both a clean balance sheet and a cohesive digital grid. I bring structured logic and design harmony together.</p>
-                </div>
-                <div style="padding-right: 15px;">
-                    <h3 style="font-size: 1rem; color: var(--muted-gold); text-transform: uppercase; margin-bottom: 12px; letter-spacing: 1px; font-weight: 700;">03. Calm Over Chaos</h3>
-                    <p style="font-size: 0.95rem; color: var(--text-gray);">I thrive on turning messy, complex ideas into predictable, repeatable processes. If a project feels completely overwhelming to you, it feels like an exciting puzzle to me.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <h1>Reliable support for the details that keep your business moving.</h1>
 
-    <!-- Services Section -->
-    <section id="services" style="background: var(--warm-beige); padding: 100px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee;">
-        <div class="container">
-            <div style="text-align: center; margin-bottom: 70px;">
-                <span class="hero-label">Expert Capabilities</span>
-                <h2 style="font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--midnight-teal);">Tailored support where your business needs it most.</h2>
-            </div>
-            
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;">
-                
-                <!-- Service 1 -->
-                <div style="padding: 40px; background: #fff; border: 1px solid #eef; border-radius: 12px; display: flex; flex-direction: column;">
-                    <p style="color: var(--midnight-teal); font-weight: 700; margin-bottom: 5px; text-transform: uppercase; font-size: 1.1rem; font-family: 'Playfair Display', serif;">Strategic Operations</p>
-                    <p style="color: var(--muted-gold); font-style: italic; font-size: 0.9rem; margin-bottom: 25px;">I clean up the backend so your frontend can shine.</p>
-                    <ul class="services-list">
-                        <li>Standard operating procedures (SOP) development</li>
-                        <li>Inbox triage and calendar management</li>
-                        <li>QuickBooks Online bookkeeping support</li>
-                        <li>Expense tracking and digital record organization</li>
-                        <li>Task tracking, travel, and project coordination</li>
-                    </ul>
-                    <p class="card-result"><strong>The Result:</strong> Less friction, zero missed details, and hours returned to your working week.</p>
-                </div>
+    <p>
+      I help business owners stay organized through administrative assistance,
+      bookkeeping support, record keeping, and everyday business operations.
+    </p>
 
-                <!-- Service 2 -->
-                <div style="padding: 40px; background: #fff; border: 1px solid #eef; border-radius: 12px; display: flex; flex-direction: column;">
-                    <p style="color: var(--midnight-teal); font-weight: 700; margin-bottom: 5px; text-transform: uppercase; font-size: 1.1rem; font-family: 'Playfair Display', serif;">Social Media Management</p>
-                    <p style="color: var(--muted-gold); font-style: italic; font-size: 0.9rem; margin-bottom: 25px;">Consistent, high-value visibility without the creative burnout.</p>
-                    <ul class="services-list">
-                        <li>Data-driven content planning and scheduling</li>
-                        <li>Aesthetic grid curation and layout design</li>
-                        <li>Social media caption copywriting & asset research</li>
-                        <li>Engagement and organic community management</li>
-                        <li>Workflow assets optimization across channels</li>
-                    </ul>
-                    <p class="card-result"><strong>The Result:</strong> A loyal digital community and a brand assets grid that sells even when you are offline.</p>
-                </div>
+    <a href="#contact" class="btn">Let's Work Together</a>
+    <a href="#portfolio" class="btn btn-outline">View My Work</a>
+  </div>
+</section>
 
-                <!-- Service 3 -->
-                <div style="padding: 40px; background: #fff; border: 1px solid #eef; border-radius: 12px; display: flex; flex-direction: column;">
-                    <p style="color: var(--midnight-teal); font-weight: 700; margin-bottom: 5px; text-transform: uppercase; font-size: 1.1rem; font-family: 'Playfair Display', serif;">Advanced Systems Architecture</p>
-                    <p style="color: var(--muted-gold); font-style: italic; font-size: 0.9rem; margin-bottom: 25px;">Custom digital ecosystems designed around the way you think.</p>
-                    <ul class="services-list">
-                        <li>Custom corporate Notion workspace building</li>
-                        <li>Integrated elite client management portals</li>
-                        <li>Central project hubs and automated trackers</li>
-                        <li>Information architecture & tech stack alignment</li>
-                    </ul>
-                    <p class="card-result"><strong>The Result:</strong> Total system visibility over your projects and an elevated client lifecycle experience.</p>
-                </div>
+<!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
 
-            </div>
-        </div>
-    </section>
+    <div>
+      <!-- Replace this image path with your uploaded profile photo -->
+      <img
+        src="assets/images/profile.jpg"
+        alt="Ann Debbie Bedrijo"
+        class="profile-photo"
+      >
+    </div>
 
-    <!-- Strategic Tech Stack Section -->
-    <section style="background: #fff; padding: 100px 0; border-bottom: 1px solid #eee;">
-        <div class="container">
-            <div style="text-align: center; margin-bottom: 60px;">
-                <span class="hero-label">Systems Proficiency</span>
-                <h2 style="font-family: 'Playfair Display', serif; font-size: 2.4rem; color: var(--midnight-teal);">Software Ecosystems</h2>
-            </div>
-            
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; text-align: center;">
-                <div>
-                    <h4 style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted-gold); margin-bottom: 20px; font-weight: 700;">Operations</h4>
-                    <p style="font-size: 0.95rem; color: var(--text-gray); line-height: 2.2;">Notion • Slack • Trello<br>Google Workspace<br>Microsoft 365</p>
-                </div>
-                <div>
-                    <h4 style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted-gold); margin-bottom: 20px; font-weight: 700;">Financial</h4>
-                    <p style="font-size: 0.95rem; color: var(--text-gray); line-height: 2.2;">QuickBooks Online<br>Excel • Wise</p>
-                </div>
-                <div>
-                    <h4 style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted-gold); margin-bottom: 20px; font-weight: 700;">Marketing</h4>
-                    <p style="font-size: 0.95rem; color: var(--text-gray); line-height: 2.2;">Canva • CapCut • Buffer<br>Meta Business Suite<br>Mailchimp • Pinterest</p>
-                </div>
-                <div>
-                    <h4 style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted-gold); margin-bottom: 20px; font-weight: 700;">Efficiency & AI</h4>
-                    <p style="font-size: 0.95rem; color: var(--text-gray); line-height: 2.2;">ChatGPT • Claude • Gemini<br>Zoom • Google Meet<br>Loom • Calendly</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div>
+      <div class="eyebrow">About Me</div>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="container" style="padding: 100px 0;">
-        <div style="text-align: center; margin-bottom: 80px;">
-            <span class="hero-label">Case Studies</span>
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 2.8rem; color: var(--midnight-teal);">Proven Systems, Real Impact</h2>
-        </div>
+      <h2>Practical experience. A thoughtful approach to support.</h2>
 
-        <!-- Project 1: Brand Board -->
-        <div class="work-card" style="flex-direction: row-reverse;">
-            <div class="work-img"><img src="assets/images/my-brand-board.jpg" alt="Brand Identity Board"></div>
-            <div class="work-content">
-                <span class="hero-label">Visual Strategy</span>
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 15px; color: var(--midnight-teal);">Brand Identity Concept</h3>
-                <p><strong>The Challenge:</strong> Building a brand aesthetic that balances emotional connection with professional authority without looking clinical.</p>
-                <p><strong>The Solution:</strong> Curated a soft, elegant brand layout system using cohesive structural typography and rich, organic tones.</p>
-                <p class="impact-highlight">My Impact: Created a calm, modern, and highly trustworthy identity tailored for scaling lifestyle and wellness brands.</p>
-            </div>
-        </div>
-        
-        <!-- Project 2: Notion Architecture -->
-        <div class="work-card">
-            <div class="work-img"><img src="assets/images/Notion client portal.jpg" alt="Notion Portal"></div>
-            <div class="work-content">
-                <span class="hero-label">Systems Architecture</span>
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 15px; color: var(--midnight-teal);">Client Hub Systems</h3>
-                <p><strong>The Challenge:</strong> A scaling business bogged down by fragmented data across ten software tools, messy communications, and missed execution deadlines.</p>
-                <p><strong>The Solution:</strong> Engineered a unified workspace with integrated client portals, asset libraries, SOP trackers, and dynamic calendars.</p>
-                <p class="impact-highlight">My Impact: Eliminated administrative blind spots, cut search overhead, and gave the business complete operational clarity.</p>
-            </div>
-        </div>
+      <p class="description">
+        I'm Ann Debbie, a Philippines-based General Virtual Assistant
+        transitioning into remote support.
+      </p>
 
-        <!-- Project 3: Bookkeeping -->
-        <div class="work-card" style="flex-direction: row-reverse;">
-            <div class="work-img"><img src="assets/images/strategic-bookkeeping-financial-dashboard.jpg" alt="Financial Tracking"></div>
-            <div class="work-content">
-                <span class="hero-label">Operations</span>
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 15px; color: var(--midnight-teal);">Strategic Bookkeeping</h3>
-                <p><strong>The Challenge:</strong> Scattered expenses, unmapped transactions, and end-of-month panic distorting accurate strategic cash-flow decisions.</p>
-                <p><strong>The Solution:</strong> Streamlined an audit-ready bookkeeping engine inside QuickBooks Online with clean data parsing rules and categorized ledgers.</p>
-                <p class="impact-highlight">My Impact: Handed the founder complete real-time visibility over health metrics and slashed calculation anxiety.</p>
-            </div>
-        </div>
+      <p class="description" style="margin-top:15px">
+        My professional background includes bookkeeping, front desk
+        operations, customer service, and administrative responsibilities.
+        These roles taught me the importance of accuracy, organization,
+        and clear communication.
+      </p>
 
-        <!-- Project 4: Content Lifecycle -->
-        <div class="work-card">
-            <div class="work-img"><img src="assets/images/content planner.jpg" alt="Content Planner"></div>
-            <div class="work-content">
-                <span class="hero-label">Marketing Ops</span>
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 15px; color: var(--midnight-teal);">Content Lifecycle Planning</h3>
-                <p><strong>The Challenge:</strong> Inconsistent social media visibility and sudden creative fatigue pulling the operator away from execution.</p>
-                <p><strong>The Solution:</strong> Constructed a central social engine mapping content lifecycles weeks ahead from raw ideation straight to scheduled drop queues.</p>
-                <p class="impact-highlight">My Impact: Kept digital channels highly consistent and impactful without requiring daily founder attention.</p>
-            </div>
-        </div>
+      <p class="description" style="margin-top:15px">
+        I enjoy organizing information, maintaining records, and helping
+        daily operations run smoothly. I'm also continuing to improve
+        my technical skills through hands-on practice and learning.
+      </p>
 
-        <!-- Project 5: Video Engine -->
-        <div class="work-card" style="flex-direction: row-reverse;">
-            <div class="work-img" style="background: #000; padding: 0;">
-                <video autoplay loop muted playsinline><source src="assets/images/fairy-embrace.mp4" type="video/mp4"></video>
-            </div>
-            <div class="work-content">
-                <span class="hero-label">Creative Management</span>
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 15px; color: var(--midnight-teal);">Visual Brand Assets</h3>
-                <p><strong>The Challenge:</strong> Managing high volumes of short-form media assets across campaigns without diluting aesthetic quality or brand continuity.</p>
-                <p><strong>The Solution:</strong> Built an agile creative repository optimizing storage structure, quick metadata discovery, and automated template scaling.</p>
-                <p class="impact-highlight">My Impact: Created a streamlined content pipeline that scales post output while maintaining premium, high-integrity design standards.</p>
-            </div>
-        </div>
+      <div class="note">
+        <strong>My approach:</strong>
+        Organized work, clear communication, attention to detail,
+        and reliable follow-through.
+      </div>
+    </div>
 
-        <!-- Project 6: Social Media Post Design -->
-        <div class="work-card">
-            <div class="work-img"><img src="assets/images/smm-sample.jpg" alt="Social Media Post Design"></div>
-            <div class="work-content">
-                <span class="hero-label">Content Creation</span>
-                <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 15px; color: var(--midnight-teal);">Social Media Design Sample</h3>
-                <p><strong>The Challenge:</strong> Cutting through saturated feeds with high-value, organic imagery that drives deep audience connection.</p>
-                <p><strong>The Solution:</strong> Deployed a minimalist social grid post combining warm lighting tones, clean typography layouts, and clear value statements.</p>
-                <p class="impact-highlight">My Impact: Transformed a static graphic update into a highly polished, relatable piece that sparks engagement and captures organic attention.</p>
-            </div>
-        </div>
-    </section>
+  </div>
+</section>
 
-    <!-- Experience Section -->
-    <section id="experience" style="background-color: var(--warm-beige); padding: 100px 5%; border-top: 1px solid #eee; border-bottom: 1px solid #eee;">
-        <div style="max-width: 1100px; margin: 0 auto;">
-            <div style="text-align: center; margin-bottom: 70px;">
-                <span class="hero-label">Professional Timeline</span>
-                <h2 style="font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--midnight-teal);">Experience & Track Record</h2>
-            </div>
+<!-- SERVICES -->
+<section class="soft" id="services">
+  <div class="container">
 
-            <div style="display: flex; flex-direction: column; gap: 30px; max-width: 850px; margin: 0 auto;">
-                <!-- Role 1 -->
-                <div style="background: #fff; padding: 40px; border-radius: 12px; border: 1px solid #eee;">
-                    <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 15px;">
-                        <div>
-                            <h3 style="font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--midnight-teal);">Strategic Operations Partner & Bookkeeper</h3>
-                            <p style="font-size: 0.95rem; color: var(--muted-gold); font-weight: 500;">Freelance / Contract Partner</p>
-                        </div>
-                        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-gray); background: var(--warm-beige); padding: 6px 12px; border-radius: 4px;">2023 - 2025</span>
-                    </div>
-                    <p style="font-size: 0.95rem; color: var(--text-gray);">
-                        Designing and maintaining corporate information systems for growing startups, entrepreneurs, and industrial creators. Directly managing complex financial records through QuickBooks Online, structuring airtight internal documentation architectures inside Notion, and mapping project roadmaps to ensure strict, friction-free execution.
-                    </p>
-                </div>
+    <div class="section-intro">
+      <div class="eyebrow">What I Offer</div>
+      <h2>How I can support your business</h2>
+      <p>
+        Practical assistance for everyday administrative and operational tasks.
+      </p>
+    </div>
 
-                <!-- Role 2 -->
-                <div style="background: #fff; padding: 40px; border-radius: 12px; border: 1px solid #eee;">
-                    <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 15px;">
-                        <div>
-                            <h3 style="font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--midnight-teal);">Social Media Manager & Brand Strategist</h3>
-                            <p style="font-size: 0.95rem; color: var(--muted-gold); font-weight: 500;">Independent Consultant</p>
-                        </div>
-                        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-gray); background: var(--warm-beige); padding: 6px 12px; border-radius: 4px;">Present</span>
-                    </div>
-                    <p style="font-size: 0.95rem; color: var(--text-gray);">
-                        Overseeing digital visual presence and organic audience engagement pipelines for dynamic thought leaders and small brands. Handling asset ideation, curation of high-end aesthetics, script and caption copywriting, and short-form video formatting to guarantee consistent narrative value without ongoing founder exhaustion.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="grid">
 
-    <!-- Call to Action Banner Section -->
-    <section style="background: #fff; padding: 90px 0; text-align: center; border-bottom: 1px solid #eee;">
-        <div class="container" style="max-width: 800px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 2.4rem; color: var(--midnight-teal); margin-bottom: 20px;">Ready to put an end to the endless to-do list?</h2>
-            <p style="font-size: 1.1rem; color: var(--text-gray); line-height: 1.7; margin-bottom: 0;">
-                Imagine waking up tomorrow with an inbox that’s already sorted, a social media feed that’s already scheduled, and a clear roadmap for the week ahead. That reality is just a conversation away.
-            </p>
-        </div>
-    </section>
+      <div class="card">
+        <h3>Administrative Support</h3>
+        <ul>
+          <li>Email organization and follow-ups</li>
+          <li>Calendar and appointment coordination</li>
+          <li>Data entry and document formatting</li>
+          <li>File and record organization</li>
+          <li>Basic online research</li>
+        </ul>
+      </div>
 
-    <!-- Footer Contact Section -->
-    <footer id="contact" style="background: var(--midnight-teal); color: white; padding: 100px 0 40px; text-align: center;">
-        <div class="container">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 20px; color: #fff;">Let’s build something seamless together.</h2>
-            <p style="max-width: 650px; margin: 0 auto 15px; color: rgba(255,255,255,0.75); font-size: 1.1rem; line-height: 1.6;">
-                Whether you need to fix a broken operational system, elevate your social media presence, or completely offload your daily administrative tasks—I’m here to help you breathe easier.
-            </p>
-            <p style="max-width: 500px; margin: 0 auto 30px; color: var(--muted-gold); font-size: 0.95rem; font-style: italic;">
-                Expect a thoughtful response within 24–48 business hours.
-            </p>
-            <p style="margin-bottom: 40px; font-weight: 600; font-size: 1.3rem; letter-spacing: 1px; color: var(--muted-gold);">+63 994 607 6378</p>
-            
-            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=debeebedrijo72@gmail.com" target="_blank" class="btn" style="background: white; color: var(--midnight-teal) !important; border: 1px solid white;">Email Me</a>
-                <a href="https://www.linkedin.com/in/ann-debbie-bedrijo-75a74a300/" target="_blank" class="btn" style="background: transparent; border: 1px solid white;">LinkedIn Profile</a>
-            </div>
-            
-            <div style="margin-top: 90px; padding-top: 35px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.75rem; color: rgba(255,255,255,0.4); letter-spacing: 2px; text-transform: uppercase;">
-                © 2026 ANN DEBBIE BEDRIJO | STRATEGIC VIRTUAL SUPPORT
-            </div>
-        </div>
-    </footer>
+      <div class="card">
+        <h3>Bookkeeping Support</h3>
+        <ul>
+          <li>Income and expense tracking</li>
+          <li>Spreadsheet updates</li>
+          <li>Receipt and transaction organization</li>
+          <li>Basic reconciliation assistance</li>
+          <li>Financial record organization</li>
+        </ul>
+      </div>
 
-    <!-- Interactive Navigation Engine Scripts -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const header = document.getElementById('site-nav');
-            const menuBtn = document.getElementById('menu-btn');
-            const navMenu = document.getElementById('nav-menu');
-            const navLinks = document.querySelectorAll('.nav-links li');
-            const sections = document.querySelectorAll('header[id], section[id]');
+      <div class="card">
+        <h3>Business Operations Support</h3>
+        <ul>
+          <li>Daily sales and activity reports</li>
+          <li>Customer and appointment records</li>
+          <li>Inventory tracking</li>
+          <li>Task and workflow organization</li>
+          <li>Checklists and documentation</li>
+        </ul>
+      </div>
 
-            // 1. Dynamic Scroll Background & Shadow Engine
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 20) {
-                    header.classList.add('scrolled');
-                } else {
-                    header.classList.remove('scrolled');
-                }
+      <div class="card">
+        <h3>Social Media Support</h3>
+        <ul>
+          <li>Content calendar organization</li>
+          <li>Canva graphic preparation</li>
+          <li>Caption formatting and proofreading</li>
+          <li>Social media post scheduling</li>
+          <li>Content organization using Buffer</li>
+        </ul>
+      </div>
 
-                // 2. Automated Scroll-Spy Active Section Indicator
-                let currentSectionId = 'home';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop - 120;
-                    if (window.scrollY >= sectionTop) {
-                        currentSectionId = section.getAttribute('id');
-                    }
-                });
+    </div>
+  </div>
+</section>
 
-                navLinks.forEach(li => {
-                    li.classList.remove('active');
-                    const linkAnchor = li.querySelector('a').getAttribute('href');
-                    if (linkAnchor === `#${currentSectionId}`) {
-                        li.classList.add('active');
-                    }
-                });
-            });
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
 
-            // 3. Mobile Hamburger Menu Interaction Toggle
-            menuBtn.addEventListener('click', () => {
-                menuBtn.classList.toggle('open');
-                navMenu.classList.toggle('open');
-            });
+    <div class="section-intro">
+      <div class="eyebrow">My Portfolio</div>
+      <h2>Selected Work and Practice Projects</h2>
+      <p>
+        These sample projects demonstrate how I approach organization,
+        reporting, and administrative tasks. Practice projects are
+        independent learning exercises, not paid client engagements.
+      </p>
+    </div>
 
-            // Close Mobile Drawers instantly when an option is clicked
-            document.querySelectorAll('.nav-links a').forEach(link => {
-                link.addEventListener('click', () => {
-                    menuBtn.classList.remove('open');
-                    navMenu.classList.remove('open');
-                });
-            });
-        });
-    </script>
+    <div class="grid">
+
+      <div class="card">
+        <span class="project-label">Practice Project</span>
+        <h3>Bookkeeping and Expense Tracker</h3>
+        <p>
+          An Excel workbook designed to organize income, expenses,
+          categories, and monthly totals.
+        </p>
+        <p><strong>Skills:</strong> Excel, formulas, financial tracking.</p>
+      </div>
+
+      <div class="card">
+        <span class="project-label">Practice Project</span>
+        <h3>Daily Sales Dashboard</h3>
+        <p>
+          A sample dashboard for monitoring daily sales, transaction
+          counts, and performance against targets.
+        </p>
+        <p><strong>Skills:</strong> Excel, reporting, data organization.</p>
+      </div>
+
+      <div class="card">
+        <span class="project-label">Practice Project</span>
+        <h3>Notion Task Management</h3>
+        <p>
+          A sample workspace for organizing tasks, priorities,
+          deadlines, and progress.
+        </p>
+        <p><strong>Skills:</strong> Notion, task tracking, organization.</p>
+      </div>
+
+      <div class="card">
+        <span class="project-label">Practice Project</span>
+        <h3>Social Media Content Calendar</h3>
+        <p>
+          A content planning sample with post topics, captions,
+          publishing dates, and content formats.
+        </p>
+        <p><strong>Skills:</strong> Canva, Buffer, content planning.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="soft" id="experience">
+  <div class="container">
+
+    <div class="section-intro">
+      <div class="eyebrow">Professional Background</div>
+      <h2>Experience I bring to remote support</h2>
+      <p>
+        My previous roles gave me hands-on experience in bookkeeping,
+        customer service, transactions, and daily operations.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="job">
+        <div class="date">JUNE 2026 – DECEMBER 2026</div>
+        <h3>Receptionist / Senior Receptionist</h3>
+        <p><strong>Payapa Wellness & Spa</strong></p>
+        <p>
+          Handled front desk responsibilities, appointment coordination,
+          customer inquiries, daily transactions, and end-of-day
+          account balancing.
+        </p>
+      </div>
+
+      <div class="job">
+        <div class="date">JANUARY 2024 – MARCH 2025</div>
+        <h3>Bookkeeper / Treasurer</h3>
+        <p><strong>Olivares Homeowners Association</strong></p>
+        <p>
+          Supported bookkeeping, financial record keeping,
+          transaction documentation, and routine administrative tasks.
+        </p>
+      </div>
+
+      <div class="job">
+        <div class="date">SEPTEMBER 2014 – MAY 2018</div>
+        <h3>Bookkeeper / Front Desk Associate</h3>
+        <p><strong>Bikram Yoga Studio – Eastwood</strong></p>
+        <p>
+          Handled front desk duties, customer assistance,
+          bookkeeping-related tasks, and daily administrative work.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="container">
+
+    <div class="section-intro">
+      <div class="eyebrow">My Working Toolkit</div>
+      <h2>Tools I use and continue to learn</h2>
+      <p>
+        I build my skills through practical exercises and
+        hands-on experience.
+      </p>
+    </div>
+
+    <div class="tools">
+
+      <span class="tool">Microsoft Excel</span>
+      <span class="tool">Google Workspace</span>
+      <span class="tool">Microsoft 365</span>
+      <span class="tool">Canva</span>
+      <span class="tool">Buffer</span>
+      <span class="tool">Notion</span>
+      <span class="tool">Trello</span>
+      <span class="tool">Asana</span>
+      <span class="tool">Slack</span>
+      <span class="tool">ZenSoft</span>
+      <span class="tool">Mindbody</span>
+      <span class="tool">Xero · Upskilling</span>
+      <span class="tool">QuickBooks Online · Upskilling</span>
+      <span class="tool">ChatGPT</span>
+      <span class="tool">Gemini</span>
+
+    </div>
+
+    <p class="tool-note">
+      Xero and QuickBooks Online are currently part of my
+      upskilling. My familiarity with each tool varies.
+    </p>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="eyebrow" style="color:#e1c6b8">
+      Let's Connect
+    </div>
+
+    <h2>Let's make your day-to-day work more organized.</h2>
+
+    <p>
+      Looking for administrative or business support?
+      I'd be happy to learn about your business, understand
+      your needs, and discuss how I can help.
+    </p>
+
+    <!-- Replace the email below with your preferred professional email -->
+    <a href="mailto:YOUR-EMAIL@example.com" class="btn">
+      Email Me
+    </a>
+
+    <a
+      href="https://www.linkedin.com/in/ann-debbie-bedrijo-75a74a300/"
+      target="_blank"
+      rel="noopener"
+      class="btn"
+    >
+      LinkedIn Profile
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Ann Debbie Bedrijo | General Virtual Assistant
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', function() {
+  navLinks.classList.toggle('open');
+});
+
+navLinks.querySelectorAll('a').forEach(function(link) {
+  link.addEventListener('click', function() {
+    navLinks.classList.remove('open');
+  });
+});
+</script>
 
 </body>
 </html>
+
+
