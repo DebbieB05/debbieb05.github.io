@@ -4,11 +4,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ann Debbie Bedrijo | General Virtual Assistant, Administrative and Bookkeeping Support.">
+<meta name="description" content="Ann Debbie Bedrijo, a Philippines-based General Virtual Assistant offering administrative, bookkeeping, and business support.">
+<meta property="og:title" content="Ann Debbie Bedrijo | General Virtual Assistant">
+<meta property="og:description" content="Administrative support, bookkeeping and business support.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://debbieb05.github.io/">
+<meta property="og:image" content="https://debbieb05.github.io/assets/images/db-professional-profile.jpg">
 
 <title>Ann Debbie Bedrijo | General Virtual Assistant</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -18,7 +23,7 @@
   --gold: #C5A059;
   --cream: #faf7f3;
   --text: #344444;
-  --muted: #6d7a79;
+  --muted: #53625f;
 }
 
 * {
@@ -347,89 +352,99 @@ footer {
     padding: 75px 0;
   }
 }
+
+h3,.nav-links a,.btn,.logo-sub,.tagline{font-family:'Montserrat',sans-serif}
+h3{font-size:18px}
+h1{font-size:clamp(36px,5vw,56px)}
+h1,h2{text-wrap:balance}
+.hero{padding:80px 0}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;align-items:center}
+.tagline{color:var(--teal);font-weight:600;margin-bottom:14px}
+.hero .tagline{color:var(--teal);margin-bottom:14px;font-size:15px}
+.role{font-size:13px;color:var(--muted);margin-top:18px}
+.profile-photo{display:block;aspect-ratio:4/5;min-height:0;max-width:360px;margin:auto;border-radius:180px 180px 10px 10px;box-shadow:16px 16px 0 var(--beige)}
+.narrow{max-width:760px}
+.narrow p+p{margin-top:15px}
+.soft .card{border-color:#eadfd6}
+#services .card,#portfolio .card{border-top:3px solid var(--gold)}
+#services .card:last-child{grid-column:1/-1}
+#services .card:last-child ul{columns:2 260px}
+.project-label{text-transform:none;border-radius:20px}
+.btn{border:1px solid var(--teal)}
+.contact .btn{border-color:white}
+.nav-links a:hover{color:var(--teal);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:6px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:10px;top:10px;z-index:200;background:white;padding:10px}
+@media(max-width:760px){.hero{padding:56px 0}.hero-grid{grid-template-columns:1fr;gap:44px}.profile-photo{max-width:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.shot{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px;margin-bottom:16px}
 </style>
 </head>
 
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header>
   <nav class="container">
     <a href="#home" class="logo">Ann Debbie Bedrijo</a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#tools">Tools</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-<main>
+<main id="main">
 
 <!-- HOME -->
 <section class="hero" id="home">
-  <div class="container">
-    <div class="eyebrow">General Virtual Assistant</div>
-
-    <h1>Reliable support for the details that keep your business moving.</h1>
-
-    <p>
-      I help business owners stay organized through administrative assistance,
-      bookkeeping support, record keeping, and everyday business operations.
-    </p>
-
-    <a href="#contact" class="btn">Let's Work Together</a>
-    <a href="#portfolio" class="btn btn-outline">View My Work</a>
+  <div class="container hero-grid">
+    <div>
+      <p class="tagline">Your Silent Partner in Growth</p>
+      <h1>Reliable support for the details that keep your business moving.</h1>
+      <p>I help business owners stay organized with administrative support, bookkeeping, and everyday business operations.</p>
+      <a href="#contact" class="btn">Let's Work Together</a>
+      <a href="#portfolio" class="btn btn-outline">View My Work</a>
+      <div class="role">General Virtual Assistant | Administrative Support | Bookkeeping &amp; Business Support</div>
+    </div>
+    <img src="assets/images/db-professional-profile.jpg" alt="Portrait of Ann Debbie Bedrijo" class="profile-photo" width="360" height="450">
   </div>
 </section>
 
 <!-- ABOUT -->
 <section id="about">
-  <div class="container about-grid">
-
-    <div>
-      <!-- Replace this image path with your uploaded profile photo -->
-      <img
-        src="assets/images/profile.jpg"
-        alt="Ann Debbie Bedrijo"
-        class="profile-photo"
-      >
-    </div>
-
-    <div>
-      <div class="eyebrow">About Me</div>
-
+  <div class="container">
+    <div class="narrow">
       <h2>Practical experience. A thoughtful approach to support.</h2>
-
       <p class="description">
         I'm Ann Debbie, a Philippines-based General Virtual Assistant
         transitioning into remote support.
       </p>
-
-      <p class="description" style="margin-top:15px">
+      <p class="description">
         My professional background includes bookkeeping, front desk
         operations, customer service, and administrative responsibilities.
         These roles taught me the importance of accuracy, organization,
         and clear communication.
       </p>
-
-      <p class="description" style="margin-top:15px">
+      <p class="description">
         I enjoy organizing information, maintaining records, and helping
         daily operations run smoothly. I'm also continuing to improve
         my technical skills through hands-on practice and learning.
       </p>
-
       <div class="note">
         <strong>My approach:</strong>
         Organized work, clear communication, attention to detail,
         and reliable follow-through.
       </div>
     </div>
-
   </div>
 </section>
 
@@ -438,7 +453,6 @@ footer {
   <div class="container">
 
     <div class="section-intro">
-      <div class="eyebrow">What I Offer</div>
       <h2>How I can support your business</h2>
       <p>
         Practical assistance for everyday administrative and operational tasks.
@@ -481,6 +495,16 @@ footer {
       </div>
 
       <div class="card">
+        <h3>Customer Service Support</h3>
+        <ul>
+          <li>Responding to customer inquiries</li>
+          <li>Appointment booking and confirmations</li>
+          <li>Customer follow-ups</li>
+          <li>Keeping customer records updated</li>
+        </ul>
+      </div>
+
+      <div class="card">
         <h3>Social Media Support</h3>
         <ul>
           <li>Content calendar organization</li>
@@ -500,7 +524,6 @@ footer {
   <div class="container">
 
     <div class="section-intro">
-      <div class="eyebrow">My Portfolio</div>
       <h2>Selected Work and Practice Projects</h2>
       <p>
         These sample projects demonstrate how I approach organization,
@@ -512,6 +535,7 @@ footer {
     <div class="grid">
 
       <div class="card">
+        <img class="shot" src="assets/images/strategic-bookkeeping-financial-dashboard.jpg" alt="Sample financial dashboard on a laptop" loading="lazy">
         <span class="project-label">Practice Project</span>
         <h3>Bookkeeping and Expense Tracker</h3>
         <p>
@@ -532,6 +556,7 @@ footer {
       </div>
 
       <div class="card">
+        <img class="shot" src="assets/images/Notion%20client%20portal.jpg" alt="Sample Notion client portal" loading="lazy">
         <span class="project-label">Practice Project</span>
         <h3>Notion Task Management</h3>
         <p>
@@ -542,6 +567,7 @@ footer {
       </div>
 
       <div class="card">
+        <img class="shot" src="assets/images/content%20planner.jpg" alt="Sample content planner on a tablet" loading="lazy">
         <span class="project-label">Practice Project</span>
         <h3>Social Media Content Calendar</h3>
         <p>
@@ -561,7 +587,6 @@ footer {
   <div class="container">
 
     <div class="section-intro">
-      <div class="eyebrow">Professional Background</div>
       <h2>Experience I bring to remote support</h2>
       <p>
         My previous roles gave me hands-on experience in bookkeeping,
@@ -611,7 +636,6 @@ footer {
   <div class="container">
 
     <div class="section-intro">
-      <div class="eyebrow">My Working Toolkit</div>
       <h2>Tools I use and continue to learn</h2>
       <p>
         I build my skills through practical exercises and
@@ -651,10 +675,6 @@ footer {
 <section class="contact" id="contact">
   <div class="container">
 
-    <div class="eyebrow" style="color:#e1c6b8">
-      Let's Connect
-    </div>
-
     <h2>Let's make your day-to-day work more organized.</h2>
 
     <p>
@@ -663,10 +683,7 @@ footer {
       your needs, and discuss how I can help.
     </p>
 
-    <!-- Replace the email below with your preferred professional email -->
-    <a href="mailto:YOUR-EMAIL@example.com" class="btn">
-      Email Me
-    </a>
+    <a href="mailto:debeebedrijo72@gmail.com" class="btn">Email Me</a>
 
     <a
       href="https://www.linkedin.com/in/ann-debbie-bedrijo-75a74a300/"
@@ -691,17 +708,16 @@ const menuBtn = document.getElementById('menuBtn');
 const navLinks = document.getElementById('navLinks');
 
 menuBtn.addEventListener('click', function() {
-  navLinks.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', navLinks.classList.toggle('open'));
 });
 
 navLinks.querySelectorAll('a').forEach(function(link) {
   link.addEventListener('click', function() {
     navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
   });
 });
 </script>
 
 </body>
 </html>
-
-
